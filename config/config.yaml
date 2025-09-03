@@ -1,0 +1,2 @@
+base_url: http://localhost:8000 #请替换成真实的地址
+timeout: 10

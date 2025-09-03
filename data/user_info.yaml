@@ -1,0 +1,10 @@
+- case_name: 获取用户信息
+  method: GET
+  url: /api/v1/user/info
+  headers:
+    Content-Type: application/json
+  expected:
+    status_code: 200
+    body:
+      code: 0
+      msg: 用户信息获取成功

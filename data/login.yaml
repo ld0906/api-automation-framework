@@ -1,0 +1,27 @@
+- case_name: 用户登录成功
+  method: POST
+  url: /api/v1/login
+  headers:
+    Content-Type: application/json
+  json:
+    username: testuser
+    password: 123456
+  expected:
+    status_code: 200
+    body:
+      code: 0
+      msg: 登录成功
+
+- case_name: 用户名为空
+  method: POST
+  url: /api/v1/login
+  headers:
+    Content-Type: application/json
+  json:
+    username: ""
+    password: 123456
+  expected:
+    status_code: 400
+    body:
+      code: 1001
+      msg: 用户名不能为空
